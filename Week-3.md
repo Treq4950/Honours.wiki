@@ -1,6 +1,6 @@
 ## Goals for week 3
 #### * Revise the following algorithms from earlier years:
-###### 1. Variations of the Dijkstra's shortest path
+###### 1. Dijkstra's shortest path
 ###### 2. Branch and Bound
 ###### 3. A*
 #### * Section 2.7, page 50 in reference [3] - V. Velichkov, Recent Methods for Cryptanalysis of Symmetric-key Cryptographic Algorithms, PhD thesis, http://www.cosic.esat.kuleuven.be/publications/thesis-197.pdf
@@ -8,3 +8,5 @@
 
 ##
 ## Progress in achieving the weekly goals
+#### * Revision of Dijkstra's algorithm
+###### - Watched and understood Dijkstra's algorithm from _Computerphile_, https://www.youtube.com/watch?v=GazC3A4OQTE&ab_channel=Computerphile
