@@ -10,4 +10,6 @@
 #### 1) Revision of Dijkstra's algorithm
 * Watched and understood some introductions to Dijkstra's algorithm on Youtube
 * Read about Dijkstra's algorithm in Wikipedia
-
+#### ) Revision of A*
+* Watched and understood some introductions to the A* search algorithm on Youtube
+* Read about the A* search algorithm in Wikipedia
