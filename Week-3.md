@@ -9,7 +9,7 @@
 ##
 ## Progress in achieving the weekly goals
 #### 1) Revision of Dijkstra's algorithm
-* Watched and understood an introduction to Dijkstra's algorithm from Computerphile 
+* Watched and understood introductions to Dijkstra's algorithm on Youtube
 *
 *
 
