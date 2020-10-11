@@ -8,5 +8,6 @@
 
 ##
 ## Progress in achieving the weekly goals
-#### * Revision of Dijkstra's algorithm
+#### 1) Revision of Dijkstra's algorithm
 Watched and understood Dijkstra's algorithm from Computerphile (https://www.youtube.com/watch?v=GazC3A4OQTE&ab_channel=Computerphile)
+* 
