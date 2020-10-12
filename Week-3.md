@@ -28,6 +28,13 @@
 * Understood how the biadjcency matrices of appropriate α, β, γ values (e.g., A<sub>000</sub>) from appendix A.1 are constructed using the subgraphs that I constructed from appendix A.2.
 * Understood how the multiplication of these matrices along with 2 custom matrices in a certain order gives us the number of paths #P, which can then be used directly to calculate the differential probability xdp<sup>+</sup>.
 * Understood that the computation for the probability adp<sup>⊕</sup> can be derived using matrices in the same way as for xdp<sup>+</sup>.
+* Found out that the problem of finding an output difference γ such that its probability over all possible output differences is maximal is equivalent to finding a shortest path in a node-weighted binary tree.
+* Made the connection between what I learnt about A* and how it can be used in this algorithm.
+* Understood that A* is a good choice, because it guarantees that the optimal solution will be found, provided that the evaluation function f never underestimates the probability of the best output difference. 
+* To-Do: Read and understand the following:
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Read and understand the definition of the evaluation function f.
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Read and understand the proof of why f never underestimates the probability of the best output difference.
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Spend a great amount of time analyzing the pseudo-code for the algorithm in page 54. Understand each line, try examples to get comfortable with the notation and getting an intuition why things behave the way they behave.
 #### 5) Progress with the material on The Algorithm described in reference [1]:
 * I did not make any progress with reference [1] because of the large number of deadlines for various assignments and courseworks I had due this week.
 
