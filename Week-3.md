@@ -17,7 +17,7 @@
 * Remembered and better understood the definition of an S-function
 * Understood why addition modulo 2<sup>n</sup> is an S-function
 * Understood the difference between a T-function and an S-function:
-Understood that S-functions are subsets of T-functions (more strict definitions), as well as understood
+Understood that S-functions are subsets of T-functions (a more strict definition), as well as understood
 why squaring modulo 2<sup>n</sup> is a T-function, but not an S function.
 *
 *
