@@ -21,8 +21,9 @@
 * Understood why addition modulo 2<sup>n</sup> is an S-function
 * Understood the difference between a T-function and an S-function - Understood that S-functions are subsets of T-functions (a more strict definition), as well as understood why squaring modulo 2<sup>n</sup> is a T-function, but not an S function.
 * Understood the definition for the XOR differential probability of addition modulo 2<sup>n</sup> (xdp<sup>+</sup>)
+* Understood that the alfa, beta and gama symbols represent fixed xor differences
 * Understood the form of the S-function that is used compute the probability (xdp<sup>+</sup>)
-* 
+* Understood the graph representation, how to construct it, why there are 8 subraphs in total (for every value of the 3-tuple) and how the differential probability can be derived from the number of paths in the graph
 *
 *
 #### 5) Progress with the material on The Algorithm described in reference [1]:
