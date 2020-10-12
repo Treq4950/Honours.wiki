@@ -23,8 +23,8 @@
 * Understood the definition for the XOR differential probability of addition modulo 2<sup>n</sup> (xdp<sup>+</sup>)
 * Understood that the alfa, beta and gama symbols represent fixed xor differences
 * Understood the form of the S-function that is used compute the probability (xdp<sup>+</sup>)
-* Understood the graph representation, how to construct it, why there are 8 subraphs in total (for every value of the 3-tuple) and how the differential probability can be derived from the number of paths in the graph
-*
+* Understood the graph representation, how to construct it and why there are 8 possible subraphs in total (for every value of the 3-tuple of fixed diferences (alpha, betal gamma)). 
+* Understood how the differential probability can be derived from the number of paths in the graph
 *
 #### 5) Progress with the material on The Algorithm described in reference [1]:
 * I did not make any progress with reference [1] because of the large number of deadlines for various assignments and courseworks I had due this week.
