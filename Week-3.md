@@ -23,6 +23,7 @@
 #### 4) Progress with the material on The Algorithm described in reference [1]:
 * I did not make any progress with reference [1] because of the large number of deadlines for various assignments and courseworks I had due this week.
 
-### Summary
+##
+## Summary
 
 * Most of the goals for week 3 were achieved, and, considering the circumstances, reasonable progress have been made. It is probably time, however, to start increasing the learning pace for the project. Week 5 is ahead, in which it is necessary to demonstrate the knowledge gained for the appropriate area, as well as the fact that I did not yet start implementing the actual algorithm.
