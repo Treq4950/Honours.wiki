@@ -29,4 +29,4 @@
 ##
 ## Summary
 
-* Most of the goals for week 3 were achieved, and, considering the circumstances, reasonable progress have been made. It is time, however, to start increasing the learning pace for the project. Week 5 is ahead, in which it is necessary to demonstrate the knowledge gained for the appropriate area, as well as the fact that I did not start implementing the actual algorithm.
+* Most of the goals for week 3 were achieved, and, considering the circumstances, reasonable progress has been made. It is time, however, to start increasing the learning pace for the project. Week 5 is ahead, in which it is necessary to demonstrate the knowledge gained for the appropriate area, as well as the fact that I did not start implementing the actual algorithm.
