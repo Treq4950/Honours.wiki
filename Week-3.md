@@ -1,5 +1,6 @@
 ## Goals for week 3
-####  * Revise the following algorithms from earlier years:
+#### * Create a github wiki page for keeping track of the state of this project.
+#### * Revise the following algorithms from earlier years:
 ###### 1. Dijkstra's shortest path
 ###### 2. A*
 #### * Reference [3] - V. Velichkov, Recent Methods for Cryptanalysis of Symmetric-key Cryptographic Algorithms, PhD thesis, http://www.cosic.esat.kuleuven.be/publications/thesis-197.pdf
@@ -7,23 +8,25 @@
 
 ##
 ## Progress in achieving the weekly goals
-#### 1) Revision of Dijkstra's algorithm:
+#### 1) The github wiki page:
+* Created an easy to follow structure for the wiki page
+#### 2) Revision of Dijkstra's algorithm:
 * Watched and understood an introduction to Dijkstra's algorithm on Youtube
 * Read about Dijkstra's algorithm on Wikipedia
-#### 2) Revision of A*:
+#### 3) Revision of A*:
 * Watched and understood an introduction to the A* search algorithm on Youtube
 * Read about the A* search algorithm on Wikipedia
-#### 3) Revision of things learnt in Week 2 + Our Algorithm (finding the highest probability output difference from a given operation):
+#### 4) Revision of things learnt in Week 2 + Our Algorithm (finding the highest probability output difference from a given operation):
 * Remembered and better understood the definition of an S-function
 * Understood why addition modulo 2<sup>n</sup> is an S-function
 * Understood the difference between a T-function and an S-function - Understood that S-functions are subsets of T-functions (a more strict definition), as well as understood why squaring modulo 2<sup>n</sup> is a T-function, but not an S function.
 * 
 *
 *
-#### 4) Progress with the material on The Algorithm described in reference [1]:
+#### 5) Progress with the material on The Algorithm described in reference [1]:
 * I did not make any progress with reference [1] because of the large number of deadlines for various assignments and courseworks I had due this week.
 
 ##
 ## Summary
 
-* Most of the goals for week 3 were achieved, and, considering the circumstances, reasonable progress have been made. It is probably time, however, to start increasing the learning pace for the project. Week 5 is ahead, in which it is necessary to demonstrate the knowledge gained for the appropriate area, as well as the fact that I did not yet start implementing the actual algorithm.
+* Most of the goals for week 3 were achieved, and, considering the circumstances, reasonable progress have been made. It is time, however, to start increasing the learning pace for the project. Week 5 is ahead, in which it is necessary to demonstrate the knowledge gained for the appropriate area, as well as the fact that I did not start implementing the actual algorithm.
