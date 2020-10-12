@@ -11,18 +11,18 @@
 #### 1) The github wiki page:
 * Created an easy to follow structure for the wiki page
 #### 2) Revision of Dijkstra's algorithm:
-* Watched and understood an introduction to Dijkstra's algorithm on Youtube
-* Read about Dijkstra's algorithm on Wikipedia
+* Watched and understood an introduction to Dijkstra's algorithm on Youtube.
+* Read about Dijkstra's algorithm on Wikipedia.
 #### 3) Revision of A*:
-* Watched and understood an introduction to the A* search algorithm on Youtube
-* Read about the A* search algorithm on Wikipedia
+* Watched and understood an introduction to the A* search algorithm on Youtube.
+* Read about the A* search algorithm on Wikipedia.
 #### 4) Revision of things learnt in Week 2 + Our Algorithm (finding the highest probability output difference from a given operation):
-* Remembered and better understood the definition of an S-function
-* Understood why addition modulo 2<sup>n</sup> is an S-function
+* Remembered and better understood the definition of an S-function.
+* Understood why addition modulo 2<sup>n</sup> is an S-function.
 * Understood the difference between a T-function and an S-function - Understood that S-functions are subsets of T-functions (a more strict definition), as well as understood why squaring modulo 2<sup>n</sup> is a T-function, but not an S function.
-* Understood the definition for the XOR differential probability of addition modulo 2<sup>n</sup> (xdp<sup>+</sup>)
-* Understood that the alfa, beta and gama symbols represent fixed xor differences
-* Understood the form of the S-function that is used compute the probability (xdp<sup>+</sup>)
+* Understood the definition for the XOR differential probability of addition modulo 2<sup>n</sup> (xdp<sup>+</sup>).
+* Understood that the alfa, beta and gama symbols represent fixed xor differences.
+* Understood the form of the S-function that is used compute the probability (xdp<sup>+</sup>).
 * Understood the graph representation, how to construct it using equations 2.8-2.12 and 2.13-2.19 in page 32 and why there are 8 possible subraphs in total (for every value of the 3-tuple of fixed diferences (α, β, γ)). 
 * Reconstructed the 8 graphs myself and tried creating paths using equations 2.8-2.19 for different α, β, γ values.
 * Understood that the computation for the probability adp<sup>⊕</sup> can be derived using matrices in the same way as for xdp<sup>+</sup>.
