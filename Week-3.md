@@ -26,6 +26,7 @@
 * Understood the bipartite graph representation, how to construct it using equations 2.8-2.12 and 2.13-2.19 in page 32 and why there are 8 possible subraphs in total (for every value of the 3-tuple of fixed diferences (α, β, γ)). 
 * Reconstructed the 8 graphs myself and tried creating paths using equations 2.8-2.19 for different α, β, γ values.
 * Understood how the biadjcency matrices of appropriate α, β, γ values (e.g., A<sub>000</sub>) from appendix A.1 are constructed using the subgraphs that I constructed from appendix A.2.
+* Understood how the multiplication of these matrices along with 2 custom matrices in a certain order gives us the number of paths #P, which can then be used directly to calculate the differential probability xdp<sup>+</sup>.
 * Understood that the computation for the probability adp<sup>⊕</sup> can be derived using matrices in the same way as for xdp<sup>+</sup>.
 #### 5) Progress with the material on The Algorithm described in reference [1]:
 * I did not make any progress with reference [1] because of the large number of deadlines for various assignments and courseworks I had due this week.
