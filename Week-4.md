@@ -16,4 +16,4 @@
 ##
 ## Summary
 
-* Goals for week 4 were achieved and reasonable progress has been made. Week 5 is ahead, in which it is necessary to write around 5 pages for the [background chapter](https://www.inf.ed.ac.uk/teaching/courses/proj/background.html), send it to your supervisor, and then discuss it in the next meeting on Monday in Week 6. This will be the goal for Week 5. I think I have gained enough knowledge on this topic to start implementing the actual algorithm. Work on the implementation of the algorithm can begin in week 6.
+* Goals for week 4 were achieved and reasonable progress has been made. Week 5 is ahead, in which it is necessary to write around 5 pages for the [background chapter](https://www.inf.ed.ac.uk/teaching/courses/proj/background.html). We will then discuss it in the next meeting on Monday in Week 6 and jointly fill out [this form](http://cpc.cx/sFB). This will be the goal for Week 5 and will not be evaluted. I think I have gained enough knowledge on this topic to start implementing the actual algorithm. Work on the implementation of the algorithm can begin in week 6.
