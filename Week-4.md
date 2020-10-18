@@ -11,8 +11,9 @@
 * Vector X<sub>i</sub> = [x<sub>i,0</sub>  x<sub>i,1</sub>  ... x<sub>i,N-1</sub>] is a transition probability vector, where each entry is >= 0, and the sum of entries is <= 1.
 * ||X<sub>i</sub>|| is the 1-norm of X<sub>i</sub> (sum of the absolute values of each entry).
 * ||X<sub>i</sub>|| is calculated as ||A<sub>w[i]</sub>A<sub>w[i-1]</sub>...A<sub>w[0]</sub>C||, which looks almost the same as the number of paths between (s<sub>1</sub>[0], s<sub>2</sub>[0]) and any of the 4 end states (s<sub>1</sub>[n], s<sub>2</sub>[n]). Except, in this case, we don't have L at the start, and we start multiplying matrices from the index downwards, instead of from n-1.
+*
 
 ##
 ## Summary
 
-* Most of the goals for week 3 were achieved, and, considering the circumstances, reasonable progress has been made. It is time, however, to start increasing the learning pace for the project. Week 5 is ahead, in which it is necessary to demonstrate the knowledge gained for the appropriate area, as well as the fact that I did not start implementing the actual algorithm.
+* Goals for week 4 were achieved and reasonable progress has been made. Week 5 is ahead, in which it is necessary to write around 5 pages for the [background chapter](https://www.inf.ed.ac.uk/teaching/courses/proj/background.html), send it to your supervisor, and then discuss it in the next meeting on Monday in Week 6. This will be the goal for Week 5. I think I have gained enough knowledge on this topic to start implementing the actual algorithm. Work on the implementation of the algorithm can begin in week 6.
