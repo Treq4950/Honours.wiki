@@ -8,7 +8,7 @@
 ##
 ## Progress in achieving the weekly goals
 #### 1) The definition of the evaluation function f:
-* XD
+* Vector X<sub>i</sub> = [x<sub>i, 0</sub> x<sub>i, 1</sub> ... x<sub>i, N-1</sub>] is a transition probability vector.
 
 ##
 ## Summary
