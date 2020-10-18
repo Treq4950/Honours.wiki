@@ -1,5 +1,4 @@
 ## Goals for week 4
-#### * Create a github wiki page for keeping track of the state of this project.
 #### * From reference [3]:
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Read and understand the definition of the evaluation function f.
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Read and understand the proof of why f never underestimates the probability of the best output difference.
@@ -8,8 +7,8 @@
 
 ##
 ## Progress in achieving the weekly goals
-#### 1) The github wiki page:
-* Created an easy to follow structure for the wiki page
+#### 1) The definition of the evaluation function f:
+* XD
 
 ##
 ## Summary
