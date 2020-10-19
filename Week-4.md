@@ -17,6 +17,8 @@
 * We define a sequence of row vectors (defining a matrix) G<sub>i,r </sub>, 0<=r<N, 0<=i<n.
 * Each G<sub>i, r</sub> is LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub> (the remaining terms from X<sub>i</sub>), where each matrix A is chose such that G<sub>i, r</sub>H<sub>r</sub> is maximized.
 * Finally, we arrive at the definition for the evaluation function f for a node at level i --> [Definition](https://prnt.sc/v21uxe)
+
+#### 2) Proof that the evaluation function f never underestimates the probability of the best output difference:
 * Define row vector G<sub>i</sub> as LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i</sub>X<sub>i</sub> is maximized. 
 
 ##
