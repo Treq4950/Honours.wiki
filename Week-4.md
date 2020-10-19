@@ -14,14 +14,14 @@
 * The cost of the node at level i is ||X<sub>i</sub>||
 * ||X<sub>i</sub>|| is calculated as ||A<sub>w[i]</sub>A<sub>w[i-1]</sub>...A<sub>w[0]</sub>C||, which looks almost the same as the number of paths between (s<sub>1</sub>[0], s<sub>2</sub>[0]) and any of the 4 end states (s<sub>1</sub>[n], s<sub>2</sub>[n]). Except, in this case, we don't have L at the start, and we start multiplying matrices from the index downwards, instead of from n-1.
 * H<sub>r</sub> is a column vector 1xN, of which the r-th element (counting from 0) is 1 and all other elements are 0
-* We define a sequence of row vectors (defining a matrix) G<sub>i,r </sub>, 0 <= r < N, 0 <= i < n.
+* We define a sequence of row vectors (defining a matrix) G<sub>i,r </sub>, 0<=r<N, 0<=i<n.
 * Each G<sub>i, r</sub> is LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub> (he remaining terms from X<sub>i</sub>)
 * Finally, we arrive at the definition for the evaluation function f for a node at level i:
 ![](https://prnt.sc/v21uxe)
 
 
 
-* Define row vector G<sub>i</sub> as L A<sub>w[n-1] </sub> A<sub>w[n-2] </sub>...A <sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i</sub> X<sub>i</sub> is maximized. 
+* Define row vector G<sub>i</sub> as LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i</sub>X<sub>i</sub> is maximized. 
 
 ##
 ## Summary
