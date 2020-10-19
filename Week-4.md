@@ -21,7 +21,7 @@
 
 
 
-* Define row vector G<sub>i<sub>    as L A<sub>w[n-1] </sub> A<sub>w[n-2] </sub>...A <sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i<sub>X<sub>i<sub> is maximized. 
+* Define row vector G<sub>i<sub> as L A<sub>w[n-1] </sub> A<sub>w[n-2] </sub>...A <sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i<sub> X<sub>i<sub> is maximized. 
 
 ##
 ## Summary
