@@ -23,7 +23,7 @@
 * This proof was essential in proving that the A* algorithm will always guarantee an optimal solution.
 
 #### 3) Summary for the pseudo-code of the algorithm in page 54:
-* From the definition and proof for the evaluation function f, I understood why the function is optimal. Additionally, I understood how A* is used and ran multiple times at each level i in the binary tree, starting with the MSB (or level n-1), then on the 2 MSBs, etc... A* is used to find the next optimal matrix A in the sequence LA...C at each step and we choose from 2 matrices. For example, we choose between Matrix A<sub>000</sub> and A<sub>001</sub>, as α, β are given inputs.
+* From the definition and proof for the evaluation function f, I understood why the function is optimal. Additionally, I understood how A* is used and ran multiple times at each level i in the binary tree, starting with the MSB (or level n-1), then on the 2 MSBs, etc... A* is used to find the next optimal matrix A in the sequence LA...C at each step and we choose from 2 matrices. For example, we choose between Matrix A<sub>000</sub> and A<sub>001</sub>, as α = 0, β = 0 (for this specific example) are given inputs.
 * The pseudo code was thoroughly analyzed and understood and should be very useful.
 #### 4) Appendix C in reference [1]:
 * Apparently, appendix C and the pseudo code for the algorithm in reference [1] is identical material to what I read in reference [3]. The rest of the material is very technical, and I think it is fair to discuss which other parts of reference [1], if any, I should cover before getting my hands on implementing the algorithm.
