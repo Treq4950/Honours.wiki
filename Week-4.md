@@ -16,8 +16,7 @@
 * H<sub>r</sub> is a column vector 1xN, of which the r-th element (counting from 0) is 1 and all other elements are 0
 * We define a sequence of row vectors (defining a matrix) G<sub>i,r </sub>, 0<=r<N, 0<=i<n.
 * Each G<sub>i, r</sub> is LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub> (he remaining terms from X<sub>i</sub>)
-* Finally, we arrive at the definition for the evaluation function f for a node at level i --> ![Definition](https://prnt.sc/v21uxe)
-
+* Finally, we arrive at the definition for the evaluation function f for a node at level i --> [Definition](https://prnt.sc/v21uxe)
 
 
 * Define row vector G<sub>i</sub> as LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i</sub>X<sub>i</sub> is maximized. 
