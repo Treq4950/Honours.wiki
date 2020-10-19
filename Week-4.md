@@ -22,6 +22,11 @@
 * There is no need to provide a rigorous proof in the summary. The proof was understood and, if needed for revision, it is available in page 52 of reference [3].
 * This proof was essential in proving that the A* algorithm will always guarantee and optimal solution.
 
+#### 3) Summary for the pseudo-code of the algorithm in page 54:
+* 
+* 
+* 
+
 ##
 ## Summary
 
