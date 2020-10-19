@@ -20,7 +20,7 @@
 
 #### 2) Proof that the evaluation function f never underestimates the probability of the best output difference:
 * There is no need to provide a rigorous proof in the summary. The proof was understood and, if needed for revision, it is available in page 52 of reference [3].
-* This proof wass essential in proving that the A* algorithm will always guarantee and optimal solution.
+* This proof was essential in proving that the A* algorithm will always guarantee and optimal solution.
 
 ##
 ## Summary
