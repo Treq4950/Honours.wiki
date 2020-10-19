@@ -8,7 +8,7 @@
 ##
 ## Progress in achieving the weekly goals
 #### 1) The definition of the evaluation function f:
-* Below I will mention quite a few definitions in order to define and understand the f function.
+* Below I will mention quite a few definitions in order to define and understand the f function. This isn't necessary in the summary, but can be helpful.
 * Vector X<sub>i</sub> = [x<sub>i,0</sub>  x<sub>i,1</sub>  ... x<sub>i,N-1</sub>] is a transition probability vector, where each entry is >= 0, and the sum of entries is <= 1.
 * ||X<sub>i</sub>|| is the 1-norm of X<sub>i</sub> (sum of the absolute values of each entry).
 * The cost of the node at level i is ||X<sub>i</sub>||
@@ -19,7 +19,7 @@
 * Finally, we arrive at the definition for the evaluation function f for a node at level i --> [Definition](https://prnt.sc/v21uxe)
 
 #### 2) Proof that the evaluation function f never underestimates the probability of the best output difference:
-* Define row vector G<sub>i</sub> as LA<sub>w[n-1]</sub>A<sub>w[n-2]</sub>...A<sub>w[i+1]</sub>, however, in this case, each matrix A is chosen such that G<sub>i</sub>X<sub>i</sub> is maximized. 
+* There is no need to provide a rigorous proof in the summary. The proof was understood and, if needed for revision, it is available in page 52 of reference [3].
 
 ##
 ## Summary
