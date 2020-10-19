@@ -10,6 +10,7 @@
 #### 1) The definition of the evaluation function f:
 * Vector X<sub>i</sub> = [x<sub>i,0</sub>  x<sub>i,1</sub>  ... x<sub>i,N-1</sub>] is a transition probability vector, where each entry is >= 0, and the sum of entries is <= 1.
 * ||X<sub>i</sub>|| is the 1-norm of X<sub>i</sub> (sum of the absolute values of each entry).
+* The cost of the node at level i is ||X<sub>i</sub>||
 * ||X<sub>i</sub>|| is calculated as ||A<sub>w[i]</sub>A<sub>w[i-1]</sub>...A<sub>w[0]</sub>C||, which looks almost the same as the number of paths between (s<sub>1</sub>[0], s<sub>2</sub>[0]) and any of the 4 end states (s<sub>1</sub>[n], s<sub>2</sub>[n]). Except, in this case, we don't have L at the start, and we start multiplying matrices from the index downwards, instead of from n-1.
 *
 
