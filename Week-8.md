@@ -15,7 +15,7 @@
 * Maintained a more formal, academic style
 * Put the equations into brackets.
 * Change referrences to the paper instead of the thesis in appropriate format.
-* To be added
+* Research complete.
 
 
 ## Questions about the Background Chapter
