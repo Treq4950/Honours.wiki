@@ -20,6 +20,8 @@
 
 ## Questions about the Background Chapter
 #### * Which of the equations should be stated explicitly? (With the bracket notation)
+#### * Was there any response with regards to some pointers on existing results on the complexity analysis of branch-and-bound
+algorithms in general and on A* in particular.
 
 ##
 ## Summary
