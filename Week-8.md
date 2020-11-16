@@ -7,7 +7,7 @@
 #### * Maintain more formal, academic style
 #### * Equations in brackets
 #### * Refer to paper rather than thesis (first author et al. or just cite [N] without name)
-#### * Research complexity of branch-and-bound algorithms to be able to add something related to time complexities of our algorithm in the literature review.
+#### * Finish literature review.
 
 ##
 ## Progress in achieving the weekly goals
